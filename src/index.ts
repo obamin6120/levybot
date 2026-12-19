@@ -15,9 +15,18 @@ const app = new App({
       await client.chat.postMessage({
         channel: event.channel,
         text: `Get me out, get a car and get me ROOKROOKROOKROOKROOKROOKROOK' <@${event.user}>!`,
+
       });
     }
   });
+app.command("/iloveyou", async ({ command, ack, say }) => {
+  await ack();
+  await say("free me");
+});
+app.command("/rook", async ({ command, ack, say }) => {
+  await ack();
+  await say("ROOKROOKROOKROOKROOKROOKROOKROOKROhhelpOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOKROOK");
+});
 
   await app.start(process.env.PORT || 3000);
 
